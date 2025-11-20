@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>@ViewData["Title"] - JobSites</title>
+	<script type="importmap"></script>
+	<link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+	<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+	@* <link rel="stylesheet" href="~/JobSites.styles.css" asp-append-version="true" /> *@
+	<link rel="stylesheet" href="~/jobnet/css/site.css" asp-append-version="true" />
+</head>
+<body>
+	<header>
+		<nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+			<div class="container-fluid">
+				<a class="navbar-brand" asp-area="" asp-controller="JobNet" asp-action="Index">JobNet</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+						aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+					<ul class="navbar-nav flex-grow-1">
+						<li class="nav-item">
+							<a class="nav-link text-dark" asp-area="" asp-controller="JobNet" asp-action="Index">Home</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+	<div class="container">
+		<main role="main" class="pb-3">
+			@RenderBody()
+		</main>
+	</div>
+
+	<footer>
+		@*  <div class="container">
+            &copy; 2025 - JobSites - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div> *@
+		<div class="footer border-top footer">
+			<div class="container">
+				<div class="row">
+					<div class="col col-12 col-md-3">
+						<img alt="STAR logo" loading="lazy" width="180" height="60" decoding="async" data-nimg="1" style="color:transparent" src="~/jobnet/images/STAR.svg">
+					</div>
+					<div class="col d-print-none col-12 col-md-3">
+						<section>
+							<h2 class="h5">Styrelsen for Arbejdsmarked og Rekruttering</h2>
+							<div class="my-405">
+								<address>
+									<div class="">
+										<p>Vermundsgade 38<br>2100 København Ø<br>CVR: 55 56 85 10</p>
+									</div>
+								</address>
+							</div>
+						</section>
+					</div>
+					<div class="col d-print-none col-12 col-md-3"><section><h2 class="h5">Links</h2><ul class="nobullet-list my-405"><li><a target="_blank" href="/hjaelp-og-support/hjaelp-og-support-til-jobnet">Vejledninger og guides</a></li><li><a target="_blank" href="/hjaelp-og-support/jobnet-support/kontakt-support">Kontakt og support</a></li><li><a href="/hjaelp-og-support/jobnets-brugerpanel">Jobnets brugerpanel</a></li></ul><div class="my-405"></div></section></div>
+					<div class="col d-print-none col-12 col-md-3">
+						<section><h2 class="h5">Webtilgængelighed og cookies</h2><ul class="nobullet-list my-405"><li><a target="_blank" href="/hjaelp-og-support/data-og-cookies/jobnets-persondatapolitik">Jobnets persondatapolitik</a></li><li><a target="_blank" href="https://www.was.digst.dk/jobnet-dk">Tilgængelighedserklæring  </a></li></ul><div class="my-405"><button class="footer_linkButton__ABwAo button button-link" aria-disabled="false" aria-live="polite"><span class="sr-only"></span>Ændre samtykke til cookies</button></div></section>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</footer>
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="~/js/site.js" asp-append-version="true"></script>
+	@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

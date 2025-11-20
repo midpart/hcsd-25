@@ -1,0 +1,109 @@
+﻿@{
+	Layout = "_Layout_JobNet";
+	ViewData["Title"] = "Serch Page";
+
+	List<string> itemList = new List<string>
+	{
+		"26328330.png", "29188327.jpeg", "29190623.png", "29190658.png", "29190941.png", "29979812.jpeg"
+	};
+	int index = 0;
+
+}
+<style>
+	body {
+		background-image: none !important;
+	}
+</style>
+
+<div class="search_container">
+
+	<div class="container px-4">
+		<div class="row gx-5">
+			<div class="col">
+				<div class="p-3">
+					<form class="d-flex justify-content-center mt-4" asp-controller="JobNet" asp-action="Search" method="GET">
+						<div class="input-group" style="">
+							<input type="text" class="form-control" placeholder="Job title or keywords">
+							<button class="btn btn-primary btn-lg" type="submit">Search Jobs</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="row">
+		<div class="col col-12">
+			@foreach (var item in itemList)
+			{
+				var title = "Data Platform Architect - Kamstrup";
+				var dec = "...g for <mark>Data Engineer</mark>s and other specialists across projects. Additionally, you will have the opportunity to co-lead our internal <mark>Data Engineer</mark>ing &amp; Arc...";
+				var kom = "KAMSTRUP A/S";
+				var date = "Frist: Snarest";
+				var location = "8660 Skanderborg";
+				if (index % 3 == 1)
+				{
+					title = "Part-time Data Engineer Consultant | Devoteam";
+					dec = "...-time <mark>Data Engineer</mark> Consultant Devoteam Studiejob København Would you like to turn dusty data into useful knowledge? And do you like to tackle real pr...";
+					kom = "Arbejdsmarkedets Tillægspension - Aarhus";
+					date = "Frist: Ikke oplyst";
+					location = "8000 Aarhus C";
+				}
+				else if (index % 3 == 2)
+				{
+					title = "Data Engineer";
+					dec = "<mark>Data Engineer</mark> undefined <mark>Data Engineer</mark> undefined undefined undefined undefined undefined Apply undefined Share undefined Are you passionate about build...";
+					kom = "Vero Moda Bruuns Galleri";
+					date = "Frist: 27. nov.";
+					location = "8000 Aarhus C";
+				}
+
+				<div class="card pb-5 roundcard mb-5 mb-md-6">
+					<div class="card-content">
+						<div class="row">
+							<div class="col d-none d-lg-flex align-items-center col-lg-2">
+								<a target="_blank" asp-controller="JobNet" asp-action="Search">
+									<img src="~/jobnet/images/@item" class="company-logo_employer-logo" alt="Logo for JobTeam A/S">
+								</a>
+							</div>
+							<div class="col col-12 col-lg-10">
+								<div class="d-flex">
+									<a class="jobadcard_link-block" target="_blank" asp-controller="JobNet" asp-action="Details" asp-q="@item" title="View jobbet">
+										<section>
+											<h3 class="h3"><p class="jobadcard_card-header">@title</p></h3>
+										</section>
+										<section><p class="jobadcard_sub-header mt-2 text-allow-newline">@kom</p></section>
+										<section class="d-flex flex-lg-row flex-column justify-content-between mr-3">
+											<p class="jobadcard_description-paragraph mb-5 text-allow-newline">@Html.Raw(dec)</p>
+										</section>
+									</a>
+									<div class="d-flex flex-column"><div class="d-none d-lg-block align-self-center ml-auto my-auto "><div class="jobadcard_job-ad-card-label px-3 py-1 bold">Ny</div></div></div>
+								</div>
+
+								<section class="d-flex align-items-center">
+									<div class="row jobadcard_grow">
+										<div class="col-12 col-lg-3">
+											<img src="~/jobnet/images/cal.PNG" />
+											@date
+										</div>
+										<div class="col-12 col-lg-3"><img src="~/jobnet/images/fultime.PNG" />Fuldtid</div>
+										<div class="col-12 col-lg-3"><img src="~/jobnet/images/location.PNG" />@location</div>
+										<div class="col-12 col-lg-3">Kopiér annonce-ID <img src="~/jobnet/images/id.PNG" /></div>
+									</div>
+									<div class="ml-905 d-none d-lg-block"></div>
+								</section>
+								<div class="d-flex flex-column flex-sm-row d-print-none">
+									<a target="_blank" class="btn btn-primary apply" asp-controller="JobNet" asp-action="Details" asp-q="@item">View jobbet</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+
+				index++;
+			}
+		</div>
+	</div>
+
+</div>

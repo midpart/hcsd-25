@@ -1,0 +1,338 @@
+﻿body {
+    background-image: url('https://jobnet.dk/bff/CmsImage//media/iz2fa4kg/bro2-jobnet-1.jpg');
+    min-height: 100vh;
+}
+
+
+.bg-white {
+    background-color: #09816b !important;
+}
+
+.card {
+    position: relative;
+    border-radius: 0;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .3);
+    border: 1px solid #747474;
+    overflow: hidden;
+    background: #fff;
+}
+
+.roundcard {
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: visible;
+    padding: clamp(24px, 1.5vw, 32px);
+}
+
+.pb-5 {
+    padding-bottom: 24px !important;
+}
+
+.d-flex {
+    display: flex !important;
+}
+
+.jobadcard_card-header {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.jobadcard_sub-header {
+    font-weight: 700;
+    font-size: 16px;
+    color: #0d6d5c;
+}
+
+.mt-2, .my-2 {
+    margin-top: 4px !important;
+}
+
+.text-allow-newline {
+    white-space: pre-wrap;
+}
+
+.flex-lg-row {
+    flex-direction: row !important;
+}
+
+.justify-content-between {
+    justify-content: space-between !important;
+}
+
+.flex-column {
+    flex-direction: column !important;
+}
+
+.mr-3, .mx-3 {
+    margin-right: 8px !important;
+}
+
+.flex-column {
+    flex-direction: column !important;
+}
+
+.company-logo_employer-logo {
+    object-fit: contain;
+    max-width: 158px;
+}
+
+.ml-auto, .mx-auto {
+    margin-left: auto !important;
+}
+
+.mb-auto, .my-auto {
+    margin-bottom: auto !important;
+}
+
+.mt-auto, .my-auto {
+    margin-top: auto !important;
+}
+
+.align-self-center {
+    align-self: center !important;
+}
+
+.jobadcard_job-ad-card-label {
+    background-color: #fff7cc;
+    color: #0d6d5c;
+    text-transform: uppercase;
+    border: 2px solid #0a8c75;
+    border-radius: 8px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+}
+
+.bold, b, strong {
+    font-weight: 700;
+}
+
+.pt-1, .py-1 {
+    padding-top: 2px !important;
+}
+
+.jobadcard_grow {
+    flex: 1 1;
+}
+
+.icon-svg {
+    vertical-align: middle;
+}
+
+.inline-svg {
+    height: 1em;
+    width: 1em;
+}
+
+.jobadcard_dividerhack {
+    margin-left: -32px;
+    margin-right: 32px;
+}
+
+.jobadcard_divider {
+    border-left: 1px solid #ccc;
+}
+
+.mt-2, .my-2 {
+    margin-top: 4px !important;
+}
+
+.mb-2, .my-2 {
+    margin-bottom: 4px !important;
+}
+
+.ml-3, .mx-3 {
+    margin-left: 8px !important;
+}
+
+.mr-3, .mx-3 {
+    margin-right: 8px !important;
+}
+
+
+.card .fc .fc-toolbar-title, .card .h1, .card .h2, .card .h3, .card .h4, .card .h5, .card h1, .card h2, .card h3, .card h4, .card h5, .fc .card .fc-toolbar-title {
+    margin: 0;
+}
+
+.card p:first-child {
+    margin-top: 0;
+}
+
+.card p {
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+.mb-md-6, .my-md-6 {
+    margin-bottom: 32px !important;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.details {
+    border-radius: 20px;
+    overflow: visible;
+    border-color: transparent;
+    padding: clamp(24px, 1.5vw, 32px);
+}
+
+a.jobadcard_link-block {
+    max-width: 100%;
+    display: block;
+    flex-grow: 1;
+    text-decoration: none;
+    color: inherit;
+}
+
+._sub-header {
+    font-weight: 500;
+    font-size: 16px;
+    color: #0d6d5c;
+}
+
+.button-link {
+    width: auto;
+    display: inline;
+    color: #0d6d5c;
+    background: none;
+    border: none;
+    text-decoration: underline;
+    padding: 0;
+    font-size: unset;
+    font-weight: unset;
+    text-align: start;
+}
+
+    .button-link:hover {
+        color: #000040;
+    }
+
+.gap-sm-large {
+    gap: 24px;
+}
+
+.gap-sm-small {
+    gap: 8px;
+}
+
+.button, .fc .fc-button, .fc a.fc-button, a.button {
+    display: inline-flex;
+    padding: 2px 14px 1px;
+    line-height: 2.4rem;
+}
+
+.apply {
+    background: #0d6d5c;
+}
+
+.italic, em {
+    font-style: italic;
+}
+
+a {
+    color: #0d6d5c;
+}
+
+a {
+    background-color: transparent;
+}
+.sticky-div {
+    position: sticky; /* sticky behavior */
+    top: 0; /* sticks 0px from top */
+    padding: 10px;
+    z-index: 100;
+}
+
+
+footer .footer {
+    background: #09816b;
+    margin-top: 0;
+    border-top: 0;
+}
+
+footer .footer {
+    padding-bottom: calc(56px + 16px);
+    padding-top: calc(24px - 1px);
+    color: #1a1a1a;
+}
+
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -16px;
+    margin-left: -16px;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.footer * {
+    color: #fff !important;
+}
+
+.footer img {
+    margin-bottom: 30px;
+}
+
+.fc footer .fc-toolbar-title, footer .fc .fc-toolbar-title, footer .h1, footer .h2, footer .h3, footer .h4, footer .h5, footer .h6, footer h1, footer h2, footer h3, footer h4, footer h5, footer h6, footer p {
+    margin: 0;
+}
+
+.mb-405, .my-405 {
+    margin-bottom: 20px !important;
+}
+
+.mt-405, .my-405 {
+    margin-top: 20px !important;
+}
+
+/*.col-md-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+}
+*/
+address, cite, dfn, var {
+    font-style: normal;
+}
+
+
+/*.fc .fc-toolbar-title, .font-lead, .form-checkbox + label, .form-error-message, .form-hint, .form-label, .form-radio + label, .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6, ol:not(.accordion):not(.tabnav):not(.accordion-bordered):not(.sidenav-list), p, ul:not(.accordion):not(.tabnav):not(.accordion-bordered):not(.nav-primary):not(.inline-list):not(.tabnav):not(.sidenav-list):not(.sidenav-sub_list) {
+    max-width: 66ch;
+}
+*/
+.nobullet-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.mb-405, .my-405 {
+    margin-bottom: 20px !important;
+}
+
+.nobullet-list > li {
+    padding-left: 0;
+}
+
+footer ul > li {
+    margin-top: 8px;
+    position: relative;
+    padding-left: 16px;
+}
+
+footer ul, footer ul > li {
+    list-style-type: none;
+    line-height: 2.4rem;
+}
+.footer_linkButton__ABwAo {
+    line-height: unset;
+    min-height: unset;
+    border-radius: unset;
+    vertical-align: unset;
+    align-items: unset;
+}
